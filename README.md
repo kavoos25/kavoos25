@@ -7,9 +7,12 @@ Bioinformatics & Single-Cell RNA-seq Specialist
 
 ## 🔬 About Me
 
-I am a computational biologist with a strong background in molecular genetics, clinical laboratory work, and bioinformatics.
+I am a molecular geneticist, computational biologist, and biomedical researcher with extensive experience in molecular genetics, clinical laboratory sciences, bioinformatics, and scientific literature analysis.
 
-My work focuses on extracting biologically meaningful insights from single-cell RNA-seq data, with particular interest in tumor microenvironment and immune cell dynamics.
+My work combines data-driven biological research with evidence-based scientific communication. In addition to conducting bioinformatics and genomics analyses, I have extensive experience reviewing primary biomedical literature, interpreting experimental and clinical evidence, and translating complex scientific concepts into clear and accessible educational content.
+
+My areas of interest include molecular genetics, precision medicine, obesity and metabolic disease, cancer biology, immunology, bioinformatics, and translational biomedical research.
+
 
 ---
 
